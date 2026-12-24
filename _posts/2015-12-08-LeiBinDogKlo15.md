@@ -24,6 +24,7 @@ lastpage: 195
 page: 173-195
 order: 173
 cycles: false
+bibtex_author: Lei, Yunwen and Binder, Alexander and Dogan, {\"{U}}r{\"{u}}n and Kloft, Marius
 author:
 - given: Yunwen
   family: Lei

@@ -25,6 +25,7 @@ lastpage: 159
 page: 145-159
 order: 145
 cycles: false
+bibtex_author: Kandemir, Melih and Hamprecht, Fred A.
 author:
 - given: Melih
   family: Kandemir

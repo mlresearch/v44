@@ -31,6 +31,7 @@ lastpage: 212
 page: 196-212
 order: 196
 cycles: false
+bibtex_author: Li, Yixuan and Yosinski, Jason and Clune, Jeff and Lipson, Hod and Hopcroft, John
 author:
 - given: Yixuan
   family: Li

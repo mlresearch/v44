@@ -21,6 +21,7 @@ lastpage: 71
 page: 60-71
 order: 60
 cycles: false
+bibtex_author: Chen, Xue-wen and Aslan, Melih and Zhang, Kunlei and Huang, Thomas
 author:
 - given: Xue-wen
   family: Chen

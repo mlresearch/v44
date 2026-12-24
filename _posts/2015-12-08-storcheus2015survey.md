@@ -20,6 +20,7 @@ lastpage: 18
 page: 1-18
 order: 1
 cycles: false
+bibtex_author: Storcheus, Dmitry and Rostamizadeh, Afshin and Kumar, Sanjiv
 author:
 - given: Dmitry
   family: Storcheus

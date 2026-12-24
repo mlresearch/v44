@@ -22,6 +22,7 @@ lastpage: 129
 page: 116-129
 order: 116
 cycles: false
+bibtex_author: Huang, Furong and Anandkumar, Animashree
 author:
 - given: Furong
   family: Huang
